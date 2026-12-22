@@ -26,7 +26,6 @@ if (list) {
     const week = document.createElement('span');
     week.textContent = 'Week ' + (i + 1);
     const topic = document.createElement('h3');
-    topic.className = 'todo'; // draft topics; delete this line once they are final
     topic.textContent = w.topic;
     const date = document.createElement('span');
     date.textContent = w.date

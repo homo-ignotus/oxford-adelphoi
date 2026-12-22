@@ -72,7 +72,8 @@ dd{margin:2px 0 0;font-size:24px;line-height:1.25}
 .greek{margin-top:20px;font-size:clamp(64px,10vw,120px);line-height:1.1;color:var(--ox)}
 .gloss{font-size:clamp(21px,2.4vw,28px);margin-top:10px}
 
-.plan{display:grid;gap:14px;justify-items:start}
+.plan li{padding:16px 0;border-top:1px solid #bfa67f;max-width:62ch}
+.plan li:first-child{border:0;padding-top:4px}
 .note{font-size:17px}
 
 ol{list-style:none;margin:0;padding:0}
@@ -90,11 +91,8 @@ ol{list-style:none;margin:0;padding:0}
 
 footer{background:var(--deep);color:#fff;margin-top:auto}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 28px;padding-block:28px}
+footer small{font-size:16px;line-height:1.45;max-width:64ch}
 
-/* Copy still to be written. Remove class="todo" when the real words go in. */
-.todo{border:1.5px dashed currentColor;padding:.35em .7em;font-style:italic;color:var(--soft);background:#fffaf0}
-dd.todo{font-size:20px;margin-top:6px}
-.hero .todo,.title .todo,#weeks .now .todo{color:#fff;background:none}
 
 @media(max-width:760px){
 .hero .wrap,.split,.ways{grid-template-columns:minmax(0,1fr)}
@@ -105,5 +103,4 @@ nav{gap:0 20px}
 #weeks li.now{margin-inline:-20px;padding-inline:20px}
 }
 section.wrap{position:relative}
-#weeks .todo{justify-self:start}
 .name .split+.split{padding-top:0}
